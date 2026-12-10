@@ -6,7 +6,7 @@ variable "APP" {
 
 variable "VERSION" {
   // renovate: datasource=pypi depName=mcp-nixos
-  default = "3.1.1"
+  default = "3.1.2"
 }
 
 variable "SOURCE" {
