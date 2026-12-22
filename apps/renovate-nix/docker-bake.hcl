@@ -6,7 +6,7 @@ variable "APP" {
 
 variable "VERSION" {
   // renovate: datasource=docker depName=ghcr.io/renovatebot/renovate
-  default = "45.48.4"
+  default = "45.49.0"
 }
 
 variable "NIX_VERSION" {
